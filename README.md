@@ -9,13 +9,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/airinduct-sim/desktop/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/airinduct-sim/desktop?label=release&color=0000F2"></a>
+  <a href="https://github.com/airinduct-sim/desktop/releases"><img alt="Unstable preview" src="https://img.shields.io/github/v/release/airinduct-sim/desktop?include_prereleases&label=unstable%20preview&color=C8743F"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-0A0A0F">
 </p>
 
 <p align="center">
   <img src="docs/screenshot.png" width="860" alt="AirInduct Sim desktop: sign-in screen with a flux plot of a transmitter and receiver coil" />
 </p>
+
+> [!WARNING]
+> **Unstable version. We are still working on it.**
+> The desktop app is an early preview: things can break or change, and there is no stable release yet.
+> For real work, please use the web app at [app.airinductsim.com](https://app.airinductsim.com).
 
 AirInduct Sim is an engineering tool for inductive wireless power transfer (WPT): model the coil
 pair, see the magnetic field, get mutual inductance and coupling, then carry the design through
@@ -25,16 +30,19 @@ file saving, notifications and automatic updates.
 
 ## Download
 
-| Platform | Download |
-|---|---|
-| macOS, Apple Silicon (M1 and later) | [AirInduct Sim for Apple Silicon (.dmg)](https://airinductsim.com/download/mac-arm64) |
-| macOS, Intel | [AirInduct Sim for Intel Macs (.dmg)](https://airinductsim.com/download/mac-x64) |
-| Windows 10 / 11, 64-bit | [Installer (.exe)](https://airinductsim.com/download/windows) · [MSI package](https://airinductsim.com/download/windows-msi) |
-| Linux x86_64 | [AppImage](https://airinductsim.com/download/linux-appimage) · [.deb](https://airinductsim.com/download/linux-deb) · [.rpm](https://airinductsim.com/download/linux-rpm) |
+The unstable preview for macOS, Windows and Linux is on the
+[Releases page](https://github.com/airinduct-sim/desktop/releases), marked as a pre-release.
+Pick the file for your system:
 
-Every version, with release notes and checksums, is on the
-[Releases page](https://github.com/airinduct-sim/desktop/releases). The app checks for updates
-when it starts and installs them after you confirm.
+| Platform | File |
+|---|---|
+| macOS, Apple Silicon (M1 and later) | `.dmg` for Apple Silicon |
+| macOS, Intel | `.dmg` for Intel |
+| Windows 10 / 11, 64-bit | `.exe` installer or `.msi` package |
+| Linux x86_64 | AppImage, `.deb` or `.rpm` |
+
+Automatic updates are paused until the first stable release. Until then, download a newer preview
+from the Releases page yourself.
 
 ### First launch
 
@@ -80,7 +88,7 @@ Python scripts, or everything at once as a ZIP.
 * `airinduct-sim://` links open a tool directly in the app, for example `airinduct-sim://optimizer`.
 * Google sign-in runs in your default browser and hands the session back to the app.
 * A clear offline screen that reconnects by itself when the network returns.
-* Signed automatic updates.
+* Signed automatic updates (paused until the first stable release).
 
 The app runs the same AirInduct Sim as the web, on the same servers: one account, the same
 results, and your designs and history in sync. An internet connection is required.
